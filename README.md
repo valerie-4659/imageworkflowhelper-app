@@ -46,15 +46,18 @@ Priorities, thumbnails, an embedded searchable guide, and a log file you can act
 
 ## Downloads
 
-Builds are not published here yet — this page is where they will land, with the release notes beside them.
+[**→ Get the latest release**](https://github.com/valerie-4659/imageworkflowhelper-app/releases/latest)
 
-Planned artefacts:
+| System | File | First launch |
+|---|---|---|
+| **macOS, Apple Silicon** | `…-mac-arm64.dmg` | Right-click the app → **Open** → confirm. Once is enough. |
+| **macOS, Intel** | `…-mac-x64.dmg` | The same. Take the x64 file — the arm64 one will not start. |
+| **Windows** | `…-win.zip` | Unpack it and run the app inside. SmartScreen: **More info** → **Run anyway**. |
+| **Linux** | `…-x64.AppImage` or `…-arm64.AppImage` | `chmod +x` it, then run it. |
 
-| System | File |
-|---|---|
-| macOS | `.dmg` |
-| Windows | `.exe` |
-| Linux | `.AppImage` |
+There is no Windows installer yet — the Windows build is a ZIP you unpack yourself.
+
+The builds are not code-signed, so your system cannot tell who published the file and says so. The warning is about a missing certificate, not about the file. There is no auto-updater: new versions are picked up from this page.
 
 ## Privacy
 
